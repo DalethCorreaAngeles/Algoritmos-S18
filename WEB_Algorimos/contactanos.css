@@ -1,0 +1,212 @@
+/* Estilos específicos para la página de contacto */
+
+/* Hero Section para contacto */
+.hero-contact {
+background: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('https://hips.hearstapps.com/hmg-prod/images/casa-lago-madera-moderna-luminosa-salon-techo-sofa-blanco-64e4917bbd854.jpg?crop=1xw:0.7093125xh;center,top&resize=1200:*') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 150px 0;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+
+.hero-contact::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none"><path fill="rgba(255,255,255,0.05)" d="M0,0 L1000,0 L1000,1000 L0,1000 Z M200,200 L800,200 L800,800 L200,800 Z" /></svg>');
+    background-size: cover;
+}
+
+.hero-contact .container {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-contact h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+.hero-contact p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* Contenedor principal - ARREGLADO */
+.contacto-container {
+    padding: 60px 0;
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Mantiene proporción 2:1 como tu original */
+    gap: 40px;
+    align-items: start;
+}
+
+/* Información de contacto - IZQUIERDA (2 partes) */
+.contacto-info {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.contacto-section {
+    margin-bottom: 40px;
+}
+
+.contacto-section:last-child {
+    margin-bottom: 0;
+}
+
+.section-title-contact {
+    color: #2c3e50;
+    font-size: 28px;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #3498db;
+    position: relative;
+}
+
+.section-title-contact::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 80px;
+    height: 3px;
+    background-color: #3498db;
+}
+
+.contacto-grid {
+    display: grid;
+    gap: 25px;
+}
+
+.contacto-item {
+    padding: 25px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #3498db;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.contacto-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 5px 20px rgba(52, 152, 219, 0.15);
+}
+
+.contacto-sucursal {
+    color: #2c3e50;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.contacto-sucursal::before {
+    content: '📍';
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.contacto-dato {
+    color: #3498db;
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    word-break: break-all;
+}
+
+/* Para los correos */
+.contacto-item:nth-child(-n+4) .contacto-dato::before {
+    content: '📧';
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+/* Para los teléfonos */
+.contacto-item:nth-child(n+5) .contacto-dato::before {
+    content: '📞';
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+/* Sección MENSAJES - DERECHA (1 parte) */
+.contacto-extra {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.formulario-placeholder {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulario-placeholder:hover {
+    transform: translateY(-5px);
+}
+
+.form-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.formulario-placeholder h3 {
+    color: #2c3e50;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.formulario-placeholder p {
+    color: #7f8c8d;
+    line-height: 1.6;
+    font-size: 14px;
+    max-width: 300px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .contacto-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .contacto-extra {
+        flex-direction: column;
+    }
+    
+    .formulario-placeholder {
+        flex: 1;
+    }
+
+    html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+}

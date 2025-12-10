@@ -1,0 +1,146 @@
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - AGLOME</title>
+    <link rel="stylesheet" href="stylosglobal.css">
+    <link rel="stylesheet" href="tienda.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">AGLO<span>ME</span><span class="peru">PERU</span></div>
+                <nav>
+                    <ul>
+                        <li><a href="inicio.html">INICIO</a></li>
+                        <li><a href="nosotros.html">NOSOTROS</a></li>
+                        <li><a href="tienda.html" class="active">TIENDA</a></li>
+                        <li><a href="contactanos.html">CONTÁCTANOS</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal de tienda -->
+    <main class="container">
+        <div class="tienda-container">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="categorias-list">
+                    <ul>
+                        <li class="active" onclick="filtrarPorCategoria('todos')">TODOS</li>
+                        <li onclick="filtrarPorCategoria('wall panel')">WALL PANEL</li>
+                        <li onclick="filtrarPorCategoria('panel muro')">PANEL MURO</li>
+                        <li onclick="filtrarPorCategoria('melamina vesto')">MELAMINA VESTO</li>
+                        <li onclick="filtrarPorCategoria('melamina hispano')">MELAMINA HISPANO</li>
+                        <li onclick="filtrarPorCategoria('durolac')">DUROLAC</li>
+                        <li onclick="filtrarPorCategoria('accesorios')">ACCESORIOS</li>
+                        <li onclick="filtrarPorCategoria('herramientas')">HERRAMIENTAS</li>
+                        <li onclick="filtrarPorCategoria('materiales especiales')">MATERIALES ESPECIALES</li>
+                    </ul>
+                </div>
+                
+                <div class="sidebar-section">
+                    <h3>RECIENTEMENTE VISTOS</h3>
+                    <ul class="recientes-list">
+                        <!-- Los productos recientes se cargarán dinámicamente desde JavaScript -->
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Contenido principal -->
+            <div class="tienda-content">
+                <div class="tienda-header">
+                    <h1 class="page-title">Lista de productos</h1>
+                    <div class="search-container">
+                        <input type="text" class="search-input" placeholder="Buscar producto...">
+                        <button class="search-btn"> Buscar</button>
+                    </div>
+                </div>
+
+                <!-- Filtros adicionales -->
+                <div class="filtros-adicionales">
+                    <div class="filtro-grupo">
+                        <label for="ordenar">Ordenar por:</label>
+                        <select id="ordenar" class="filtro-select">
+                            <option value="destacados">Destacados</option>
+                            <option value="precio-bajo">Precio: Menor a Mayor</option>
+                            <option value="precio-alto">Precio: Mayor a Menor</option>
+                            <option value="nombre">Nombre A-Z</option>
+                        </select>
+                    </div>
+                    <div class="filtro-grupo">
+                        <label for="marca">Filtrar por marca:</label>
+                        <select id="marca" class="filtro-select">
+                            <option value="todas">Todas las marcas</option>
+                            <option value="vesto">Vesto</option>
+                            <option value="hispano">Hispano</option>
+                            <option value="durolac">Durolac</option>
+                            <option value="polomite">Polomite</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Grid de productos -->
+                <div class="productos-grid">
+                    <!-- Los productos se cargarán dinámicamente desde JavaScript -->
+                </div>
+
+                <!-- Paginación -->
+                <div class="pagination">
+                </div>
+            </div>
+        </div>
+    </main>
+     <!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Consultar aquí</h3>
+                <ul>
+                    <li><a href="nosotros.html">Sobre nosotros</a></li>
+                    <li><a href="tienda.html">Nuestra tienda</a></li>
+                    <li><a href="contactanos.html">Contáctanos</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>¿Quiénes somos?</h3>
+                <p>"Somos una empresa peruana que ofrece productos y servicios para la fabricación de muebles en melamina. Nos dedicamos a satisfacer las necesidades de nuestros clientes con un amplio catálogo de productos de alta calidad, provenientes de las mejores marcas del mercado."</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contáctanos</h3>
+                <div class="contact-info">
+                    <p><strong>Num.Empresa</strong><br>+51 923197032</p>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos en</h3>
+                <p>Nuestras redes sociales</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/AglomePeru/?locale=es_LAa" 
+                       target="_blank" 
+                       class="social-link">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/aglome.peru/" 
+                       target="_blank" 
+                       class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+        <p>Copyright © 2025 Todos los derechos reservados | Desarrollado por <a href="EQUIPO-A-B-M-O-D-E-L" target="_blank">EQUIPO-A-B-M-O-D-E-L</a></p>
+        </div>
+    </div>
+</footer>
+    <script src="tienda.js"></script>
+</body>
+</html>

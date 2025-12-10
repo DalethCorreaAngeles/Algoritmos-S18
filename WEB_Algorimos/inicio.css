@@ -1,0 +1,528 @@
+/* Estilos específicos para la página de inicio */
+ 
+.logo-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo-container img{
+    height: 55px;
+    width: auto;
+}
+.logo-text{
+    font-size: 28px;
+    font-weight: 700;
+    display: flex;
+    align-items: baseline;
+    gap: 0px;
+    color: #2c3e50;
+}
+.logo-text .me {
+    font-weight: 700;
+    color: #3498db;
+}
+.logo-text .peru{ 
+    font-size: 18px;
+    font-weight: 700;
+    color: #3498db;
+    line-height: 1;
+    margin-bottom: -3px;
+}
+
+/* Hero Section con imagen de fondo */
+.hero {
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url('https://hips.hearstapps.com/hmg-prod/images/casa-lago-madera-moderna-luminosa-salon-techo-sofa-blanco-64e4917bbd854.jpg?crop=1xw:0.7093125xh;center,top&resize=1200:*') no-repeat center center/cover;
+    color: white;
+    text-align: center;
+    padding: 120px 0;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.hero .btn {
+    background: #3498db;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    display: inline-block;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.hero .btn:hover {
+    background: #2980b9;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Reset y alineación general */
+.featured-categories,
+.featured-products,
+.brands,
+.popular-products {
+    padding: 80px 0;
+    text-align: center;
+}
+
+/* Categorías destacadas - CON IMÁGENES RECTANGULARES */
+.featured-categories {
+    background-color: #ffffff;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.category-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border: 2px solid #f8f9fa;
+    text-align: center;
+    padding: 0;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(52, 152, 219, 0.2);
+    border-color: #3498db;
+}
+
+/* IMÁGENES RECTANGULARES GRANDES */
+.category-img {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.category-card:hover .category-img img {
+    transform: scale(1.05);
+}
+
+.category-info {
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.category-info h3 {
+    font-size: 18px;
+    margin: 0;
+    color: #2c3e50;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* Productos destacados - UNA SOLA COLUMNA (como en la imagen) */
+.featured-products {
+    background-color: #f8f9fa;
+}
+
+/* Cambiar a una sola columna */
+.products-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Modificar las tarjetas de productos para una columna */
+.product-card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border: 2px solid #f8f9fa;
+    text-align: left;
+    padding: 0;
+    min-height: 150px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    overflow: hidden;
+    width: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(52, 152, 219, 0.2);
+    border-color: #3498db;
+}
+
+/* IMÁGENES DE PRODUCTOS - más pequeñas y al lado del texto */
+.product-img {
+    width: 200px;
+    height: 150px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img img {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 25px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.product-info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+.product-info p {
+    color: #7f8c8d;
+    margin: 0;
+    line-height: 1.5;
+    font-size: 14px;
+    max-width: 500px;
+}
+
+/* Marcas CON IMÁGENES */
+.brands {
+    background-color: #ffffff;
+}
+
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.brand-card {
+    background: linear-gradient(135deg, #f8f9fa 0%, #ecf0f1 100%);
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(52, 152, 219, 0.15);
+    border-color: #3498db;
+}
+
+/* Contenedor de imagen de marca */
+.brand-img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.brand-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.brand-card:hover .brand-img img {
+    transform: scale(1.1);
+}
+
+.brand-info h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+.brand-info p {
+    color: #7f8c8d;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Responsive para marcas */
+@media (max-width: 768px) {
+    .brands-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        max-width: 500px;
+    }
+    
+    .brand-card {
+        min-height: 180px;
+        padding: 25px 15px;
+    }
+    
+    .brand-img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+/* Productos más buscados CON IMÁGENES */
+.popular-products {
+    background: linear-gradient(135deg, #f8f9fa 0%, #ecf0f1 100%);
+}
+
+.popular-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.popular-item {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+}
+
+.popular-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(52, 152, 219, 0.2);
+    border-color: #3498db;
+}
+
+/* Imágenes de productos populares */
+.popular-img {
+    width: 120%;
+    height: 150px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.popular-img img {
+    max-width: 120%;
+    max-height: 120%;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.popular-item:hover .popular-img img {
+    transform: scale(1.05);
+}
+
+.popular-info h3 {
+    font-size: 18px;
+    color: #2c3e50;
+    font-weight: 200;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* Responsive para productos populares */
+@media (max-width: 1024px) {
+    .popular-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 768px) {
+    .popular-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        max-width: 300px;
+    }
+    
+    .popular-item {
+        min-height: 180px;
+        padding: 15px;
+    }
+    
+    .popular-img {
+        height: 100px;
+    }
+}
+
+/* Títulos de sección mejorados */
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.section-title p {
+    color: #7f8c8d;
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+
+    .categories-grid,
+    .brands-grid,
+    .popular-grid {
+        max-width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-top {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .categories-grid,
+    .brands-grid,
+    .popular-grid {
+        width: 100%;
+        padding: 0 10px;
+    }
+
+    .category-img,
+    .product-img {
+        height: 150px !important;
+    }
+
+    /* Hero */
+    .hero {
+        padding: 50px 15px;
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .hero .btn {
+        padding: 10px 25px;
+        font-size: 0.9rem;
+    }
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+
+
